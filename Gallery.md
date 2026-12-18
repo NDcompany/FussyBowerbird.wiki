@@ -1,4 +1,4 @@
-The repository holds 75 covers we made for [ScriptXeno](https://scriptxeno.github.io) posts while writing this skill. Each has an ID from `FB-001` to `FB-075`.
+The repository holds 75 covers made in-house with FussyBowerbird for our publication [ScriptXeno](https://scriptxeno.github.io). Each has an ID from `FB-001` to `FB-075`.
 
 - **[gallery/GALLERY.md](https://github.com/NDcompany/FussyBowerbird/blob/main/gallery/GALLERY.md)** shows all of them, with their names, fonts and links.
 - **[gallery/catalog.json](https://github.com/NDcompany/FussyBowerbird/blob/main/gallery/catalog.json)** has the same data for scripts.

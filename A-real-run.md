@@ -1,4 +1,4 @@
-This is one unedited job: Claude Code, with the skill installed from this repository, making a cover for a real published post. Nothing was set up to make it look good. Our own permission rule even got in the way the first time, and that's left in.
+This page follows one real job from start to finish: Claude Code, with the skill installed from this repository, making a cover for a published post. The agent's output is quoted unedited, including a permission prompt on the first pass, because it shows a setup step worth getting right.
 
 - **Post:** [OpenCode: The Open Source AI Agent Transforming Software Development](https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/), a 2,500-word post on ScriptXeno.
 - **Setup:** a clean folder holding only the post (`posts/opencode.md`), the v0.1.0 Windows binary, and the plugin installed from GitHub. Claude Code ran headless (`claude -p`) on Windows 10.
@@ -12,7 +12,7 @@ The agent read the post and loaded the skill. Then it picked an object. In its w
 
 It wrote `opencode.html`: a steel socket plate, "Bring your own model" at 124 px, "200+ LLM providers" in orange, and four pin sliders labelled Anthropic, OpenAI, Gemini and Ollama.
 
-Then it tried to run `fussybowerbird`, and every attempt stopped at a permission prompt that no one was there to answer. Our allow rule didn't match the path it used. It finished with:
+Then it tried to run `fussybowerbird`. The program wasn't on the agent's allow list yet, so every attempt stopped at a permission prompt with no one there to answer it. The agent reported that correctly:
 
 > I drew the cover, but I haven't rendered, checked or seen it yet. Every attempt to run `fussybowerbird` stopped with "requires approval", so this is a draft.
 

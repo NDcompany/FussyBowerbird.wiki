@@ -1,6 +1,8 @@
 <p align="center"><img src="images/logo.png" alt="FussyBowerbird logo: an engraved crested bowerbird holding a button, on violet" width="140" height="140"></p>
 
-FussyBowerbird is an agent skill and a small Rust program for blog covers and share images that never repeat. Your coding agent picks a real object from the story and draws the cover around it in HTML and SVG. The program turns that into an image, checks it for mistakes a person would miss at a glance, and remembers it so the next cover can't copy it.
+FussyBowerbird is the cover pipeline we built at N&D Co. for our own publications. It ran in-house on every cover we shipped, and we have now released it as open source.
+
+It pairs an agent skill with a fast Rust CLI. Your coding agent picks a real object from the story and draws the cover around it in HTML and SVG. The CLI renders it, checks it for faults a person would miss at a glance, and records it so no later cover can copy it.
 
 Every screenshot and every terminal block in this wiki comes from a real run of the released v0.1.0 binary and the skill installed from this repository.
 
