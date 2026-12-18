@@ -1,7 +1,7 @@
 This is one unedited job: Claude Code, with the skill installed from this repository, making a cover for a real published post. Nothing was set up to make it look good. Our own permission rule even got in the way the first time, and that's left in.
 
 - **Post:** [OpenCode: The Open Source AI Agent Transforming Software Development](https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/), a 2,500-word post on ScriptXeno.
-- **Setup:** a clean folder holding only the post (`posts/opencode.md`), the v0.1.0 Windows binary, and the plugin installed from GitHub. Claude Code ran headless (`claude -p`) on Windows 10, 18 December 2026.
+- **Setup:** a clean folder holding only the post (`posts/opencode.md`), the v0.1.0 Windows binary, and the plugin installed from GitHub. Claude Code ran headless (`claude -p`) on Windows 10.
 - **Prompt:** `Make a cover for posts/opencode.md.`
 
 ## Pass 1: the drawing (83 seconds)

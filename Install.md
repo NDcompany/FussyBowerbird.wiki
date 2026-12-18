@@ -1,6 +1,6 @@
 You need two things: the program (`fussybowerbird`) and the skill, which tells your agent how to draw covers. You also need Chrome, Chromium or Edge, because the program drives a headless browser.
 
-We tested every route below from this public repository on 18 December 2026, on Windows 10.
+We tested every route below from this public repository with v0.1.0, on Windows 10.
 
 ## 1. The program
 

@@ -2,7 +2,7 @@
 
 FussyBowerbird is an agent skill and a small Rust program for blog covers and share images that never repeat. Your coding agent picks a real object from the story and draws the cover around it in HTML and SVG. The program turns that into an image, checks it for mistakes a person would miss at a glance, and remembers it so the next cover can't copy it.
 
-Every screenshot and every terminal block in this wiki comes from a real run on 18 December 2026, using the released v0.1.0 binary and the skill installed from this repository.
+Every screenshot and every terminal block in this wiki comes from a real run of the released v0.1.0 binary and the skill installed from this repository.
 
 ![A cover drawn by Claude Code with this skill: a universal travel adapter that says "Bring your own model"](images/agent-after.webp)
 

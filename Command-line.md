@@ -1,4 +1,4 @@
-The program works without any agent: in a script, a Makefile or CI. Every block on this page is real output from v0.1.0, run on 18 December 2026 in a folder holding the five example covers from [`skills/fussy-bowerbird/examples`](https://github.com/NDcompany/FussyBowerbird/tree/main/skills/fussy-bowerbird/examples).
+The program works without any agent: in a script, a Makefile or CI. Every block on this page is real output from v0.1.0, run in a folder holding the five example covers from [`skills/fussy-bowerbird/examples`](https://github.com/NDcompany/FussyBowerbird/tree/main/skills/fussy-bowerbird/examples).
 
 ## Exit codes
 

@@ -1,4 +1,4 @@
-We measured on 17 December 2026 on Windows 10, against a short [Playwright](https://playwright.dev) script that opens the same files in one browser and saves a PNG of each. Four of the six public cover skills we read take their screenshots with Playwright. Both used the same headless Chromium build.
+We measured v0.1.0 on Windows 10, against a short [Playwright](https://playwright.dev) script that opens the same files in one browser and saves a PNG of each. Four of the six public cover skills we read take their screenshots with Playwright. Both used the same headless Chromium build.
 
 Our times include the checks and two WebP files per cover; the Playwright script only saves screenshots. Each figure is the median of five runs. Memory is the peak of the whole process tree, browser included.
 
@@ -10,7 +10,7 @@ Our times include the checks and two WebP files per cover; the Playwright script
 
 For one cover it takes about the same time. For a batch it takes about half the time once the fonts are on disk, and it uses 40 to 58% less memory throughout.
 
-A spot check while writing this wiki (18 December, five example covers, fonts cached) took 3.2 s.
+A spot check on the five example covers, fonts cached, took 3.2 s.
 
 ## Why
 
