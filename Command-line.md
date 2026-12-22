@@ -5,7 +5,7 @@ The program works without any agent: in a script, a Makefile or CI. Every block 
 | Code | Meaning |
 |---|---|
 | 0 | Clean, or the command did what you asked |
-| 1 | At least one `FAIL` to fix |
+| 1 | At least one `FAIL` to fix, or `used` found the object (since 0.1.1) |
 | 2 | An error: bad input, a missing file, an object already used |
 
 `WARN` lines are worth reading, but they never change the exit code.
@@ -86,7 +86,7 @@ $ fussybowerbird used lock
 locks: row of door locks | Gabarito | #4b4fa8 #f2d9e0 #1b1a32
 ```
 
-`--all` adds the faces and colours to the full list.
+Asked about a word, it exits 0 when the object is free and 1 when it is taken (since 0.1.1), so a script can branch on it. `--all` adds the faces and colours to the full list.
 
 ## preview
 
